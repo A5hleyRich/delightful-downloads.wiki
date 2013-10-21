@@ -1,0 +1,1 @@
+**Why does the [ddownload_total_count] shortcode not show the correct download count?**
